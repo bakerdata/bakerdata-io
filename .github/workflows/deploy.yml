@@ -29,10 +29,6 @@ jobs:
 
       - name: Build
         run: npm run build
-        env:
-          # Custom domain (bakerdata.io) → keep as /
-          # GitHub subdomain only → change to /your-repo-name/
-          VITE_BASE_PATH: /
 
       - uses: actions/upload-pages-artifact@v3
         with:

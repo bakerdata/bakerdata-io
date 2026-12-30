@@ -1,0 +1,508 @@
+{
+  "_readme": "All site content lives here. Any string starting with 'TODO:' shows as a dashed placeholder in `npm run dev` and is left out of the live site. Anything with \"draft\": true behaves the same way.",
+  "meta": {
+    "title": "BakerData.IO",
+    "description": "I help SaaS founders attract paying users.",
+    "url": "https://bakerdata.io"
+  },
+  "contact": {
+    "name": "Joshua Baker",
+    "email": "joshua@bakerdata.io",
+    "linkedin": "https://linkedin.com/in/bakerdataio"
+  },
+  "header": {
+    "photo": "/img/joshua.jpg",
+    "photoAlt": "Joshua Baker",
+    "headline": "I help SaaS founders attract paying users.",
+    "cta": {
+      "label": "View my offers",
+      "href": "#offers"
+    }
+  },
+  "sections": {
+    "testimonials": "Testimonials",
+    "offers": "Offers",
+    "projects": "Projects"
+  },
+  "showProjects": false,
+  "questions": {
+    "text": "Got any questions? Contact me at"
+  },
+  "homeTestimonials": [
+    "farayi",
+    "chintamani"
+  ],
+  "testimonials": {
+    "farayi": {
+      "name": "Farayi L. Temera",
+      "role": "Founder, Chokwadi AI | Apexal",
+      "excerpt": "If you’re a founder looking for honest, direct, no-BS feedback—not feedback designed to make you feel good, but feedback designed to make you better—Joshua is the person you want in your corner.",
+      "paragraphs": [
+        "I joined Joshua’s SaaS Marketing Dojo thinking I had a clear problem and a compelling solution. What he gave me was something far more valuable: a mirror.",
+        "Joshua challenged me with a simple but powerful question: “Is this a crisis other people have labelled, or is that a conclusion you’ve reached on your own?”",
+        "That question stopped me in my tracks—because I realised I hadn’t actually asked.",
+        "Within just a few weeks, Joshua completely shifted my mindset from chasing applications to having meaningful conversations. He challenged me to stop pitching, start listening, and speak directly with 5–10 people who may genuinely be experiencing the cost of misinformation.",
+        "I’m still on that journey, but for the first time, I have clarity on what I need to do next: validate the problem by listening to the people who experience it firsthand.",
+        "If you’re a founder looking for honest, direct, no-BS feedback—not feedback designed to make you feel good, but feedback designed to make you better—Joshua is the person you want in your corner."
+      ],
+      "photo": "/img/testimonials/farayi.png"
+    },
+    "chintamani": {
+      "name": "Chintamani Modak",
+      "role": "RetainIQ",
+      "paragraphs": [
+        "Joshua redesigned RetainIQ’s homepage in Framer and helped us put the free account adoption review at the centre of the page. I appreciated how he took my feedback on the product examples and made it clearer what a Customer Success team could expect from the review. I’d recommend Joshua to early-stage B2B SaaS teams looking to explain a complex product clearly and give visitors a reason to book a conversation."
+      ],
+      "excerpt": "I’d recommend Joshua to early-stage B2B SaaS teams looking to explain a complex product clearly and give visitors a reason to book a conversation.",
+      "photo": "/img/testimonials/chintamani.png"
+    },
+    "dimitry": {
+      "draft": true,
+      "name": "Dimitry Barabash",
+      "role": "WPRooster",
+      "paragraphs": [
+        "TODO: testimonial from Dimitry once the outreach is finished"
+      ]
+    },
+    "pedro": {
+      "draft": true,
+      "name": "Pedro Veras",
+      "role": "Forminta",
+      "paragraphs": [
+        "TODO: testimonial from Pedro (if you have one)"
+      ]
+    }
+  },
+  "offers": [
+    {
+      "slug": "market-research",
+      "name": "Market Research Package",
+      "summary": "I message 80 people in your niche to validate your idea against the market, and get them onto calls with you.",
+      "forWho": "For SaaS founders who are unsure who they should be reaching out to, or how to message them. I figure all of that out for you.",
+      "price": "$600",
+      "currency": "USD",
+      "checkout": "https://buy.stripe.com/14A5kCfR06tWePEdAVfbq0r",
+      "button": "Get started",
+      "sections": [
+        {
+          "heading": "What you get",
+          "items": [
+            "Outreach to 80 people in your niche",
+            "Your idea validated against the market",
+            "Calls booked between you and the people who respond",
+            "An opening message and follow-ups, adjusted as replies come in, so you know who to message and what to say",
+            "A short report: who replied, what they said, and how that affects your strategy"
+          ]
+        },
+        {
+          "heading": "How it runs",
+          "items": [
+            "TODO: channel (LinkedIn, email, …)",
+            "TODO: who sends (your account or mine)",
+            "TODO: handover point (when a reply becomes your call)",
+            "TODO: how your existing contacts are excluded"
+          ]
+        },
+        {
+          "heading": "Timeline",
+          "items": [
+            "TODO: how long the package takes",
+            "Work starts once payment is in"
+          ]
+        },
+        {
+          "heading": "Price and payment",
+          "items": [
+            "Paid in full upfront",
+            "TODO: exit policy (what happens if either side stops partway)"
+          ]
+        }
+      ],
+      "caseStudies": [
+        "wprooster",
+        "forminta"
+      ],
+      "welcome": {
+        "steps": [
+          {
+            "title": "Book your kickoff call",
+            "href": "TODO: booking link (Cal.com / Calendly)"
+          },
+          {
+            "title": "TODO: onboarding form",
+            "href": "TODO: onboarding form URL"
+          }
+        ],
+        "need": [
+          "TODO: what you need from the client before outreach starts (e.g. product access, current ICP guess)"
+        ]
+      },
+      "promo": {
+        "price": "$420",
+        "until": "2026-12-31",
+        "label": "30% off",
+        "checkout": "https://buy.stripe.com/cNibJ09sCcSk6j8aoJfbq0s"
+      },
+      "short": "I message 80 customers in your niche by hand with the goal of booking them onto calls with you."
+    },
+    {
+      "slug": "landing-page",
+      "name": "Landing Page Redesign",
+      "summary": "Everything in the Market Research Package, plus a landing page that speaks the pain language of your ideal customer.",
+      "price": "$1,500",
+      "currency": "USD",
+      "checkout": "https://buy.stripe.com/aFaeVccEO5pS8rg2Whfbq0t",
+      "button": "Get started",
+      "sections": [
+        {
+          "heading": "How it works",
+          "steps": [
+            {
+              "title": "Outreach",
+              "text": "I message 80 people in your niche and get them onto calls with you.",
+              "href": "/services/market-research"
+            },
+            {
+              "title": "Checkpoint",
+              "text": "We agree on the ICP that resonates before I design anything."
+            },
+            {
+              "title": "Redesign",
+              "text": "A landing page built around that customer's pain, in their language."
+            }
+          ],
+          "note": "The research decides how much changes."
+        },
+        {
+          "heading": "What you get",
+          "items": [
+            "Everything in the Market Research Package",
+            "Full page copy and section structure for the segment that resonates",
+            "A working prototype of the new page, handed to you or your designer to implement in your site builder",
+            "A product walkthrough flow that starts from the customer's problem",
+            "A call-to-action path built around one conversion",
+            "Verified outcomes only, with any illustrative examples clearly labelled or left out",
+            "TODO: the format each deliverable arrives in (e.g. copy as a Google Doc, prototype as a link / repo)"
+          ]
+        },
+        {
+          "heading": "Not included",
+          "items": [
+            "Live customer interviews",
+            "Demo recordings",
+            "Publishing the page"
+          ]
+        },
+        {
+          "heading": "Revisions and quality",
+          "items": [
+            "One revision round",
+            "Bugs in my work are fixed free",
+            "A QA check of links, forms and tracking"
+          ]
+        },
+        {
+          "heading": "What I need from you",
+          "items": [
+            "Access to your product",
+            "A product walkthrough, usually on a 30–60 min call",
+            "Feedback consolidated into one list"
+          ]
+        },
+        {
+          "heading": "Timeline",
+          "items": [
+            "TODO: how long the package takes",
+            "Work starts once payment is in",
+            "Delays on your side move the end date"
+          ]
+        },
+        {
+          "heading": "Price and payment",
+          "items": [
+            "Paid in full upfront",
+            "TODO: exit policy (what happens if either side stops partway)"
+          ]
+        }
+      ],
+      "caseStudies": [
+        "retainiq",
+        "harpoonr",
+        "floats"
+      ],
+      "testimonial": "chintamani",
+      "welcome": {
+        "steps": [
+          {
+            "title": "Book your kickoff call",
+            "href": "TODO: booking link (Cal.com / Calendly)"
+          },
+          {
+            "title": "TODO: onboarding form",
+            "href": "TODO: onboarding form URL"
+          }
+        ],
+        "need": [
+          "Access to your product",
+          "A product walkthrough, usually on a 30–60 min call"
+        ]
+      },
+      "promo": {
+        "price": "$1,050",
+        "until": "2026-12-31",
+        "label": "30% off",
+        "checkout": "https://buy.stripe.com/bJebJ09sCaKc36WdAVfbq0u"
+      },
+      "short": "Everything in the Market Research package, plus a full landing page re-design, written in your customer's actual pain language, designed to make them convert."
+    },
+    {
+      "slug": "dojo",
+      "name": "SaaS Marketing Dojo",
+      "platform": "Skool community",
+      "summary": "Learn to do all of the above on your own, and network with founders like you.",
+      "price": "$24",
+      "currency": "USD",
+      "per": "mo",
+      "button": "Join the Dojo",
+      "checkout": "https://www.skool.com/project-mayhem-3339/about",
+      "short": "Learn to do it all yourself, alongside other founders."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "retainiq",
+      "name": "RetainIQ",
+      "client": "Chintamani Modak",
+      "service": "landing-page",
+      "tag": "Landing page redesign",
+      "summary": "Landing page redesign, built around my own market research methods.",
+      "url": "TODO: RetainIQ website URL",
+      "logo": "",
+      "testimonial": "chintamani",
+      "caseStudy": {
+        "sections": [
+          {
+            "heading": "The app",
+            "items": [
+              "TODO: what RetainIQ does and who it's for (one or two lines)"
+            ]
+          },
+          {
+            "heading": "The research",
+            "items": [
+              "Market research (competitor reviews, Customer Success leader language) to choose one segment and get the wording right",
+              "TODO: what the research found (the segment you chose and the language that came up)"
+            ]
+          },
+          {
+            "heading": "How it shaped the redesign",
+            "items": [
+              "The free account adoption review moved to the centre of the page",
+              "Product examples rewritten to make clear what a Customer Success team can expect from the review",
+              "A call-to-action path built around booking a conversation",
+              "Built in Framer",
+              "TODO: anything else the research changed"
+            ]
+          },
+          {
+            "heading": "Before and after",
+            "images": [
+              {
+                "src": "TODO: /img/work/retainiq-before.png",
+                "alt": "RetainIQ homepage before the redesign",
+                "caption": "Before"
+              },
+              {
+                "src": "TODO: /img/work/retainiq-after.png",
+                "alt": "RetainIQ homepage after the redesign",
+                "caption": "After"
+              }
+            ]
+          },
+          {
+            "heading": "Results",
+            "results": [
+              {
+                "value": "TODO: number",
+                "label": "TODO: metric name",
+                "definition": "TODO: exactly how this number is measured, and over what period"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wprooster",
+      "draft": true,
+      "name": "WPRooster",
+      "client": "Dimitry Barabash",
+      "service": "market-research",
+      "tag": "Market research",
+      "summary": "TODO: one line on the outreach for WPRooster",
+      "url": "TODO: WPRooster website URL",
+      "logo": "",
+      "testimonial": "dimitry",
+      "caseStudy": {
+        "sections": [
+          {
+            "heading": "The app",
+            "items": [
+              "TODO: what WPRooster does and who it's for"
+            ]
+          },
+          {
+            "heading": "The outreach",
+            "items": [
+              "TODO: who you messaged, how many, which channel, and what you said"
+            ]
+          },
+          {
+            "heading": "What we learned",
+            "items": [
+              "TODO: the ICP that resonated and the pain language that came back"
+            ]
+          },
+          {
+            "heading": "Results",
+            "results": [
+              {
+                "value": "TODO: number",
+                "label": "TODO: e.g. calls booked",
+                "definition": "TODO: exactly how this number is measured"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "forminta",
+      "name": "Forminta",
+      "client": "Pedro Veras",
+      "service": "market-research",
+      "tag": "Market research",
+      "summary": "TODO: one line on the outreach for Forminta",
+      "url": "TODO: Forminta website URL",
+      "logo": "",
+      "testimonial": "pedro",
+      "caseStudy": {
+        "draft": true,
+        "sections": [
+          {
+            "heading": "The app",
+            "items": [
+              "TODO: what Forminta does and who it's for"
+            ]
+          },
+          {
+            "heading": "The outreach",
+            "items": [
+              "TODO: who you messaged, how many, which channel, and what you said"
+            ]
+          },
+          {
+            "heading": "What we learned",
+            "items": [
+              "TODO: the ICP that resonated and the pain language that came back"
+            ]
+          },
+          {
+            "heading": "Results",
+            "results": [
+              {
+                "value": "TODO: number",
+                "label": "TODO: e.g. calls booked",
+                "definition": "TODO: exactly how this number is measured"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "harpoonr",
+      "name": "Harpoonr",
+      "service": "landing-page",
+      "tag": "My own app",
+      "summary": "Creator discovery engine.",
+      "url": "https://www.harpoonr.app",
+      "logo": "/logos/harpoonr.png",
+      "caseStudy": {
+        "draft": true,
+        "sections": [
+          {
+            "heading": "The app",
+            "items": [
+              "TODO: who Harpoonr is for and the pain it solves"
+            ]
+          },
+          {
+            "heading": "The research",
+            "items": [
+              "TODO: the outreach you did and who resonated"
+            ]
+          },
+          {
+            "heading": "How it shaped the page",
+            "items": [
+              "TODO: what the landing page says because of the research"
+            ]
+          },
+          {
+            "heading": "Results",
+            "results": [
+              {
+                "value": "TODO: number",
+                "label": "TODO: metric name",
+                "definition": "TODO: how it's measured"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "floats",
+      "name": "Floats",
+      "service": "landing-page",
+      "tag": "My own app",
+      "summary": "A to-do list app on steroids.",
+      "url": "https://www.usefloats.com",
+      "logo": "",
+      "caseStudy": {
+        "draft": true,
+        "sections": [
+          {
+            "heading": "The app",
+            "items": [
+              "TODO: who Floats is for and the pain it solves"
+            ]
+          },
+          {
+            "heading": "The research",
+            "items": [
+              "TODO: the outreach you did and who resonated"
+            ]
+          },
+          {
+            "heading": "How it shaped the page",
+            "items": [
+              "TODO: what the landing page says because of the research"
+            ]
+          },
+          {
+            "heading": "Results",
+            "results": [
+              {
+                "value": "TODO: number",
+                "label": "TODO: metric name",
+                "definition": "TODO: how it's measured"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
